@@ -1,0 +1,3 @@
+ID="42706a31-ce47-46c6-868b-5b1a0de817ed";
+RUN_AFTER=loadstring(game:HttpGet("https://cdn.project-reverse.org/visuals/mm2halloweenevent.luau"));
+loadstring(game:HttpGet("https://cdn.project-reverse.org/loader.luau"))();
